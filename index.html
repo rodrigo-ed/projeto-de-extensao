@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projeto Música na Praça</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" role="dialog" aria-label="Imagem ampliada">
+        <button class="lb-close" onclick="closeLightbox()">✕</button>
+        <button class="lb-nav lb-prev" onclick="lbStep(-1)">‹</button>
+        <img id="lb-img" src="" alt="" />
+        <button class="lb-nav lb-next" onclick="lbStep(1)">›</button>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <a href="#hero" class="nav-logo">♩ Música na <span>Praça</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#sobre" onclick="closeMenu()">Sobre</a></li>
+            <li><a href="#agenda" onclick="closeMenu()">Agenda</a></li>
+            <li><a href="#galeria" onclick="closeMenu()">Galeria</a></li>
+            <li><a href="#contato" onclick="closeMenu()">Contato</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="notes-bg" id="notesBg"></div>
+
+        <div class="hero-content">
+            <div class="hero-eyebrow">
+                <span class="section-tag">Cultura · Música · Comunidade</span>
+            </div>
+            <h1 class="hero-title">
+                Projeto<br><strong>Música<br>na Praça</strong>
+            </h1>
+            <p class="hero-desc">
+                Promovendo arte, integração social e cultura através de
+                apresentações musicais abertas à toda a comunidade, de forma
+                gratuita e acessível.
+            </p>
+            <div class="hero-buttons">
+                <a href="#sobre" class="btn btn-primary">Conheça o Projeto</a>
+                <a href="#agenda" class="btn btn-outline">Agenda de Apresentações</a>
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+        <div class="sobre-grid">
+
+            <div class="sobre-image-wrap reveal">
+                <div class="sobre-deco"></div>
+                <div class="sobre-deco2"></div>
+                <div class="sobre-image-frame">
+                    <img src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?w=800&q=80"
+                        alt="Apresentação musical na praça" />
+                </div>
+                <div class="sobre-badge">
+                    <div class="big-num">10+</div>
+                    <div class="label">Anos de<br>Projeto</div>
+                </div>
+            </div>
+
+            <div class="sobre-text reveal">
+                <div class="section-tag">Nossa história</div>
+                <h2 class="section-title" style="margin-top:.75rem">
+                    Música que <em>transforma</em><br>comunidades
+                </h2>
+                <div class="gold-line"></div>
+
+                <p>
+                    O <strong style="color:var(--cream)">Projeto Música na Praça</strong> nasceu
+                    do sonho de levar a arte musical ao coração da cidade, tornando-a
+                    acessível a todos — crianças, jovens, adultos e idosos —
+                    independentemente de classe social ou formação cultural.
+                </p>
+                <p>
+                    Com apresentações regulares em espaços públicos, o projeto já impactou
+                    milhares de pessoas, despertando o amor pela música e fortalecendo
+                    os laços da comunidade. Cada concerto é uma celebração da diversidade
+                    cultural e do poder transformador da arte.
+                </p>
+                <p>
+                    Acreditamos que a cultura é um direito de todos. Por isso, todas as
+                    nossas apresentações são gratuitas e abertas ao público, promovendo
+                    inclusão social e valorizando os artistas locais.
+                </p>
+
+                <div class="maestro-card">
+                    <div class="role">Regência e Direção Musical</div>
+                    <div class="name">Maestro João Carlos Silva</div>
+                    <p>
+                        Com mais de 20 anos de trajetória na música erudita e popular,
+                        o Maestro João Carlos é a alma criativa do projeto, unindo
+                        rigor técnico e paixão pela cultura popular.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- AGENDA -->
+    <section id="agenda">
+        <div class="agenda-inner">
+            <div class="agenda-header reveal">
+                <div class="section-tag">Próximos eventos</div>
+                <h2 class="section-title" style="margin-top:.75rem">
+                    Agenda de <em>Apresentações</em>
+                </h2>
+                <div class="gold-line"></div>
+            </div>
+
+            <div class="events-grid">
+                <!-- Card 1 -->
+                <div class="event-card reveal">
+                    <div class="event-date">
+                        <div class="day">12</div>
+                        <div class="month">Jun</div>
+                    </div>
+                    <div class="event-divider"></div>
+                    <div class="event-info">
+                        <div class="title">Música na Praça – Edição Especial</div>
+                        <div class="meta">
+                            <span data-icon="🕖">19h00</span>
+                            <span data-icon="📍">Praça Central, Centro</span>
+                        </div>
+                    </div>
+                    <span class="event-tag tag-concerto">Concerto</span>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="event-card reveal">
+                    <div class="event-date">
+                        <div class="day">20</div>
+                        <div class="month">Jun</div>
+                    </div>
+                    <div class="event-divider"></div>
+                    <div class="event-info">
+                        <div class="title">Apresentação Cultural nas Escolas</div>
+                        <div class="meta">
+                            <span data-icon="🕗">09h30</span>
+                            <span data-icon="📍">Escola Municipal Prof. Santos</span>
+                        </div>
+                    </div>
+                    <span class="event-tag tag-cultural">Cultural</span>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="event-card reveal">
+                    <div class="event-date">
+                        <div class="day">28</div>
+                        <div class="month">Jun</div>
+                    </div>
+                    <div class="event-divider"></div>
+                    <div class="event-info">
+                        <div class="title">Serenata de São João</div>
+                        <div class="meta">
+                            <span data-icon="🕖">18h00</span>
+                            <span data-icon="📍">Parque Público Municipal</span>
+                        </div>
+                    </div>
+                    <span class="event-tag tag-especial">Especial</span>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="event-card reveal">
+                    <div class="event-date">
+                        <div class="day">05</div>
+                        <div class="month">Jul</div>
+                    </div>
+                    <div class="event-divider"></div>
+                    <div class="event-info">
+                        <div class="title">Concerto de Inverno</div>
+                        <div class="meta">
+                            <span data-icon="🕖">19h30</span>
+                            <span data-icon="📍">Teatro Municipal</span>
+                        </div>
+                    </div>
+                    <span class="event-tag tag-concerto">Concerto</span>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="event-card reveal">
+                    <div class="event-date">
+                        <div class="day">15</div>
+                        <div class="month">Jul</div>
+                    </div>
+                    <div class="event-divider"></div>
+                    <div class="event-info">
+                        <div class="title">Música no Bairro – Zona Norte</div>
+                        <div class="meta">
+                            <span data-icon="🕔">16h00</span>
+                            <span data-icon="📍">Praça da Paz, Bairro Boa Vista</span>
+                        </div>
+                    </div>
+                    <span class="event-tag tag-cultural">Cultural</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria">
+        <div class="galeria-inner">
+            <div class="galeria-header reveal">
+                <div class="section-tag">Momentos especiais</div>
+                <h2 class="section-title" style="margin-top:.75rem">
+                    Nossa <em>Galeria</em>
+                </h2>
+                <div class="gold-line"></div>
+                <p style="color:var(--muted);font-size:.92rem;margin-top:.5rem;max-width:500px">
+                    Registros das apresentações, ensaios e eventos culturais que marcam nossa história.
+                </p>
+            </div>
+
+            <div class="gallery-masonry reveal" id="gallery">
+                <div class="gallery-item" onclick="openLightbox(0)">
+                    <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=600&q=80"
+                        alt="Orquestra em apresentação" />
+                    <div class="gallery-overlay">
+                        <div class="icon">⤢</div>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(1)">
+                    <img src="https://images.unsplash.com/photo-1525201548942-d8732f6617a0?w=600&q=80"
+                        alt="Músicos na praça" />
+                    <div class="gallery-overlay">
+                        <div class="icon">⤢</div>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(2)">
+                    <img src="https://images.unsplash.com/photo-1547721064-da6cfb341d50?w=600&q=80"
+                        alt="Ensaio da banda" />
+                    <div class="gallery-overlay">
+                        <div class="icon">⤢</div>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(3)">
+                    <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=600&q=80"
+                        alt="Público assistindo ao concerto" />
+                    <div class="gallery-overlay">
+                        <div class="icon">⤢</div>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(4)">
+                    <img src="https://images.unsplash.com/photo-1511192336575-5a79af67a629?w=600&q=80"
+                        alt="Violino solo" />
+                    <div class="gallery-overlay">
+                        <div class="icon">⤢</div>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(5)">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=80"
+                        alt="Palco ao ar livre" />
+                    <div class="gallery-overlay">
+                        <div class="icon">⤢</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato">
+        <div class="contato-grid">
+
+            <div class="contato-info reveal">
+                <div class="section-tag">Fale conosco</div>
+                <h2 class="section-title" style="margin-top:.75rem">
+                    Entre em <em>Contato</em>
+                </h2>
+                <div class="gold-line"></div>
+                <p class="desc">
+                    Quer participar, patrocinar ou simplesmente saber mais sobre o
+                    projeto? Estamos à disposição. Siga nossas redes sociais e
+                    acompanhe todas as novidades.
+                </p>
+
+                <div class="social-links">
+                    <a href="https://wa.me/5581900000000" target="_blank" class="social-link">
+                        <div class="social-icon si-whatsapp">📱</div>
+                        <div>
+                            <div class="s-label">WhatsApp</div>
+                            <div class="s-handle">(81) 9 0000-0000</div>
+                        </div>
+                    </a>
+                    <a href="https://instagram.com/musicanapracaoficial" target="_blank" class="social-link">
+                        <div class="social-icon si-instagram">📸</div>
+                        <div>
+                            <div class="s-label">Instagram</div>
+                            <div class="s-handle">@musicanapracaoficial</div>
+                        </div>
+                    </a>
+                    <a href="https://facebook.com/musicanapracaoficial" target="_blank" class="social-link">
+                        <div class="social-icon si-facebook">🔵</div>
+                        <div>
+                            <div class="s-label">Facebook</div>
+                            <div class="s-handle">/musicanapracaoficial</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="reveal">
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" placeholder="Seu nome" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" placeholder="seu@email.com" required />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="assunto">Assunto</label>
+                        <input type="text" id="assunto" placeholder="Como podemos ajudar?" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="msg">Mensagem</label>
+                        <textarea id="msg" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        Enviar Mensagem ›
+                    </button>
+                    <div id="form-success">
+                        ✓ Mensagem enviada! Em breve entraremos em contato.
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="name">Música na <strong>Praça</strong></div>
+                    <p>Cultura e música para toda a comunidade, de forma gratuita e acessível.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://wa.me/5581900000000" target="_blank" title="WhatsApp" aria-label="WhatsApp">📱</a>
+                    <a href="https://instagram.com/musicanapracaoficial" target="_blank" title="Instagram"
+                        aria-label="Instagram">📸</a>
+                    <a href="https://facebook.com/musicanapracaoficial" target="_blank" title="Facebook"
+                        aria-label="Facebook">🔵</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Projeto Música na Praça. Todos os direitos reservados.</p>
+                <p>Desenvolvido com ♥ para a cultura e a comunidade</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
